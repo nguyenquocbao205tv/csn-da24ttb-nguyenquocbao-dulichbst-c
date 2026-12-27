@@ -1,0 +1,3 @@
+DL02 | Da Lat | Lam Dong | 3 ngay 2 dem | 35000000 | 20
+DL03 | Nha Trang | Khanh Hoa | 4 ngay 3 dem | 50000000 | 25
+DL04 | Da Nang | Da Nang | 3 ngay 2 dem | 28000000 | 25
